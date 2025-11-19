@@ -1,0 +1,98 @@
+.weather-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.location h2 {
+  text-align: center;
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.weather-icon {
+  width: 150px;
+  height: 150px;
+}
+
+.temperature {
+  display: flex;
+  align-items: flex-start;
+}
+
+.temp-value {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.temp-unit {
+  font-size: 2rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+.weather-description {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #666;
+  text-transform: capitalize;
+  margin-bottom: 2rem;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid #eee;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+.detail-label {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 0.5rem;
+}
+
+.detail-value {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .weather-card {
+    padding: 1.5rem;
+  }
+
+  .location h2 {
+    font-size: 1.5rem;
+  }
+
+  .temp-value {
+    font-size: 3.5rem;
+  }
+
+  .weather-icon {
+    width: 100px;
+    height: 100px;
+  }
+}
